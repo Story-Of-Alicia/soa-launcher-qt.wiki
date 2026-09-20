@@ -10,7 +10,7 @@ This wiki contains setup instructions, configuration references, troubleshooting
 
 - [[Installing the Launcher]]
 - [[First Launch]]
-- [[Configuration Reference]]
+- [[Known Issues]]
 - [[Troubleshooting]]
 
 ## Platform Setup
