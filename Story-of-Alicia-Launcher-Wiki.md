@@ -1,5 +1,3 @@
-# Story of Alicia Launcher Wiki
-
 Welcome to the documentation for the **Story of Alicia Launcher**.
 
 The launcher provides a cross-platform way to install, configure, update, and run Alicia on Linux and macOS.
