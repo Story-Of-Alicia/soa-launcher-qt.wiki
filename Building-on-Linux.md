@@ -1,5 +1,3 @@
-# Building the Story of Alicia Launcher on Linux
-
 This page covers the normal ways to build the launcher on Linux from source. The packaging scripts already contain the project specific build steps, so most contributors do not need to reproduce them by hand.
 
 ## Requirements
