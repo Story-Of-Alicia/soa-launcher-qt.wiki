@@ -44,7 +44,7 @@ Includes Rosetta 2 requirements for Apple Silicon, launcher configuration, and i
 
 ## Project Resources
 
-- [[Source Code](https://github.com/Story-Of-Alicia/soa-launcher-qt)](https://github.com/Story-Of-Alicia/soa-launcher-qt)
-- [[Releases](https://github.com/Story-Of-Alicia/soa-launcher-qt/releases)](https://github.com/Story-Of-Alicia/soa-launcher-qt/releases)
-- [[Issues](https://github.com/Story-Of-Alicia/soa-launcher-qt/issues)](https://github.com/Story-Of-Alicia/soa-launcher-qt/issues)
-- [[Contributing](https://github.com/Story-Of-Alicia/soa-launcher-qt/blob/master/CONTRIBUTING.md)](https://github.com/Story-Of-Alicia/soa-launcher-qt/blob/master/CONTRIBUTING.md)
+- [[Source Code](https://github.com/Story-Of-Alicia/soa-launcher-qt)](https://github.com/Story-Of-Alicia/soa-launcher-qt)]
+- [[Releases](https://github.com/Story-Of-Alicia/soa-launcher-qt/releases)](https://github.com/Story-Of-Alicia/soa-launcher-qt/releases)]
+- [[Issues](https://github.com/Story-Of-Alicia/soa-launcher-qt/issues)](https://github.com/Story-Of-Alicia/soa-launcher-qt/issues)]
+- [[Contributing](https://github.com/Story-Of-Alicia/soa-launcher-qt/blob/master/CONTRIBUTING.md)](https://github.com/Story-Of-Alicia/soa-launcher-qt/blob/master/CONTRIBUTING.md)]
