@@ -83,5 +83,3 @@ For an existing CMake build directory, run:
 ```sh
 ctest --test-dir build-macos --output-on-failure
 ```
-
-On macOS, `build-local.sh` already runs the tests as part of the build.
