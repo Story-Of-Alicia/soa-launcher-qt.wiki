@@ -1,5 +1,3 @@
-# Install the Launcher
-
 ## Linux
 
 Download the latest **AppImage** from either:
