@@ -56,7 +56,7 @@ For most people, letting the launcher handle Proton is the easiest choice.
 
 ![Proton setup](images/03-proton-menu.png)
 
-After clicking Continue, wait for the launcher to create the Proton prefix.
+After clicking Continue, move on to choosing where the Proton prefix should be created.
 
 </details>
 
@@ -69,11 +69,19 @@ The launcher will show whether Wine and Winetricks were detected. If either one 
 
 ![Wine setup](images/04-wine-menu.png)
 
-After clicking Continue, wait for the launcher to create the Wine prefix.
+After clicking Continue, move on to choosing where the Wine prefix should be created.
 
 </details>
 
-## 4. Choose where Alicia should be installed
+## 4. Choose where to create the Wine prefix
+
+Choose where the launcher should create the Wine or Proton prefix. This is where Alicia's Windows environment and settings will be stored.
+
+The default location is recommended. If you choose another folder, make sure your user account can write to it.
+
+![Prefix location](images/05-prefix-setup.png)
+
+## 5. Choose where Alicia should be installed
 
 Choose where you want the game files to be stored.
 
@@ -85,13 +93,13 @@ The launcher will download and install the Story of Alicia game files.
 
 Let it finish before continuing.
 
-## 5. Read and accept the rules
+## 6. Read and accept the rules
 
 Before signing in, read the Story of Alicia rules and confirm that you have reviewed them.
 
 ![Rules](images/07-rules.png)
 
-## 6. Sign in
+## 7. Sign in
 
 The launcher will open the Story of Alicia login page in your browser.
 
@@ -99,7 +107,7 @@ Sign in there, then allow your browser to open the `soa://` link when it asks. T
 
 ![Sign in](images/08-sign-in.png)
 
-## 7. You are ready to play
+## 8. You are ready to play
 
 Once setup is complete, you will reach the main launcher screen. Here you just press **Enter the playtest**.
 

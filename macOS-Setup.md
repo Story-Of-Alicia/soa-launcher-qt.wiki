@@ -22,11 +22,13 @@ Alicia is a Windows game, so on macOS it needs a Wine-based runtime.
 
 The launcher checks for installed Wine runtimes and recommends one if available. You can choose **Use This Setup** or **Choose My Own** to select a runtime manually.
 
-Unlike Linux, **macOS only has the Wine setup option**. There is no Proton or UMU selection.
+Unlike Linux, macOS only has the Wine setup option. There is no Proton or UMU selection.
+
+![Easy Setup](images/02-easy-setup.png)
 
 ## 3. Set up Wine
 
-Open the section for your Mac. Both use the launcher's **Wine selection menu**, but the runtime you install is different.
+Open the section for your Mac. Both use the launcher's Wine selection menu, but the runtime you install is different.
 
 <details>
 <summary><strong>Apple Silicon - Game Porting Toolkit (recommended)</strong></summary>
@@ -45,34 +47,34 @@ If Rosetta is already installed, you can skip this. The launcher itself is unive
 
 **Install Game Porting Toolkit**
 
-1. Download the latest compatible release from [Gcenx's Game Porting Toolkit releases](https://github.com/Gcenx/game-porting-toolkit/releases).
+1. Download a compatible release from [Gcenx's Game Porting Toolkit releases](https://github.com/Gcenx/game-porting-toolkit/releases).
 2. Open the downloaded archive to extract **Game Porting Toolkit.app**.
 3. Move the extracted app into your **Applications** folder.
 4. Return to the launcher and let it check for the runtime again.
 
-If GPTK is detected, select **Use This Setup**. Otherwise, choose **Choose My Own** and select the Game Porting Toolkit app from the Wine menu.
-
-Click **Continue** and let the launcher create the Wine prefix.
+If GPTK is detected, select **Use This Setup**. Otherwise, choose **Choose My Own** and select Game Porting Toolkit from the Wine menu.
 
 ![Wine setup](images/04-wine-menu.png)
 
-**Winetricks is not required for GPTK.** Some launcher versions may incorrectly list it as a missing prerequisite. That is a launcher check issue, not a GPTK dependency. See [[Known Issues]].
+Winetricks is not required for GPTK. If the launcher incorrectly asks for it, see [[Known Issues]].
+
+After clicking Continue, move on to choosing where the Wine prefix should be created.
 
 </details>
 
 <details>
-<summary><strong>Intel Mac - Wine (not tested)</strong></summary>
+<summary><strong>Intel Mac - Wine (experimental)</strong></summary>
 
 Intel Macs do not use Rosetta 2 or the Apple Silicon GPTK distribution above.
 
-1. Install a compatible macOS Wine runtime from [WineHQ](https://www.winehq.org/download) or use an existing Wine installation.
-2. If your Wine setup needs Winetricks for Windows components, install [Homebrew](https://brew.sh/) if you do not already have it:
+1. Install a compatible macOS Wine runtime from [WineHQ](https://www.winehq.org/download), or use an existing Wine installation.
+2. If your Wine setup needs Winetricks, install [Homebrew](https://brew.sh/) first if necessary:
 
    ```bash
    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
 
-   Follow the instructions Homebrew displays, then install Winetricks:
+   Then install Winetricks:
 
    ```bash
    brew install winetricks
@@ -80,15 +82,24 @@ Intel Macs do not use Rosetta 2 or the Apple Silicon GPTK distribution above.
 
 3. Return to the launcher and choose **Choose My Own**.
 4. In the Wine menu, select your Wine app, executable, or installation folder.
-5. Click **Continue** and let the launcher create the Wine prefix.
 
 ![Wine setup](images/04-wine-menu.png)
 
-The launcher supports selecting Wine-based runtimes, but **Alicia has not been verified to run on Intel macOS**.
+After clicking Continue, move on to choosing where the Wine prefix should be created.
+
+Alicia has not been verified to run on Intel macOS.
 
 </details>
 
-## 4. Choose where Alicia should be installed
+## 4. Choose where to create the Wine prefix
+
+Choose where the launcher should create the Wine prefix used by Alicia.
+
+The default location is recommended. If you choose another folder, make sure your user account can write to it.
+
+![Wine prefix location](images/05-prefix-setup.png)
+
+## 5. Choose where Alicia should be installed
 
 Choose where you want the game files to be stored.
 
@@ -100,13 +111,13 @@ The launcher will download and install the Story of Alicia game files.
 
 Let it finish before continuing.
 
-## 5. Read and accept the rules
+## 6. Read and accept the rules
 
 Before signing in, read the Story of Alicia rules and confirm that you have reviewed them.
 
 ![Rules](images/07-rules.png)
 
-## 6. Sign in
+## 7. Sign in
 
 The launcher will open the Story of Alicia login page in your browser.
 
@@ -114,7 +125,7 @@ Sign in there, then allow your browser to open the `soa://` link when it asks. T
 
 ![Sign in](images/08-sign-in.png)
 
-## 7. You are ready to play
+## 8. You are ready to play
 
 Once setup is complete, you will reach the main launcher screen. Press **Enter the playtest**.
 
