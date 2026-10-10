@@ -45,9 +45,10 @@ If your distribution already provides Wine and Winetricks through its package ma
 
 ## 3. Set up Proton or Wine
 
-What you see here depends on what you chose above.
+What you see here depends on what you chose above. Open the section for the runtime you picked.
 
-### If you chose Proton
+<details>
+<summary><strong>Proton through UMU</strong></summary>
 
 You can let the launcher install Proton through UMU, or select a Proton runtime you already have.
 
@@ -57,7 +58,10 @@ For most people, letting the launcher handle Proton is the easiest choice.
 
 After clicking Continue, wait for the launcher to create the Proton prefix.
 
-### If you chose Wine
+</details>
+
+<details>
+<summary><strong>Wine</strong></summary>
 
 Select the Wine installation you want the launcher to use.
 
@@ -66,6 +70,8 @@ The launcher will show whether Wine and Winetricks were detected. If either one 
 ![Wine setup](images/04-wine-menu.png)
 
 After clicking Continue, wait for the launcher to create the Wine prefix.
+
+</details>
 
 ## 4. Choose where Alicia should be installed
 
