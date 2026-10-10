@@ -1,5 +1,3 @@
-# Linux Troubleshooting
-
 This page explains how to collect diagnostic information when something goes wrong with the Story of Alicia Launcher or Alicia on Linux.
 
 For common problems and solutions, check [[Known Issues]] first.
