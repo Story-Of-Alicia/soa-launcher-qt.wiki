@@ -236,7 +236,7 @@ Crash dumps can be very large and can contain private information from your comp
 
 ## Still need help?
 
-Join the [Story of Alicia Discord](https://discord.gg/storyofalicia) and ask in **#helper-chat**.
+Join the [Story of Alicia Discord](https://discord.gg/storyofalicia).
 
 Tell us what happened, what you've already tried, and the exact error code if you have one. Include the launcher log from **Show Log** if possible. Check it for private information before sending it.
 
