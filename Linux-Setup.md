@@ -1,5 +1,3 @@
-# Linux Setup
-
 This page walks through the first-time setup of the Story of Alicia Launcher on Linux.
 
 The launcher handles most of the setup for you. This page follows the setup screen by screen and explains the choices that actually matter.
