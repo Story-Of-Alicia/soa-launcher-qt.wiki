@@ -75,13 +75,9 @@ The default location is fine for most people. If you choose another drive or fol
 
 ![Game installation path](images/06-game-install.png)
 
-## 5. Install Alicia
-
 The launcher will download and install the Story of Alicia game files.
 
 Let it finish before continuing.
-
-![Installing Alicia](images/06-game-install.png)
 
 ## 6. Read and accept the rules
 
