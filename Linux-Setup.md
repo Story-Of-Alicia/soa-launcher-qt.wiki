@@ -63,14 +63,6 @@ The launcher will show whether Wine and Winetricks were detected. If either one 
 
 ![Wine setup](images/04-wine-menu.png)
 
-## 4. Let the launcher prepare the game environment
-
-The launcher will now prepare the Wine or Proton environment Alicia uses.
-
-You normally do not need to change anything here. Just let the setup finish.
-
-![Preparing the environment](images/05-prefix-setup.png)
-
 ## 5. Choose where Alicia should be installed
 
 Choose where you want the game files to be stored.
