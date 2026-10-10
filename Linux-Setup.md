@@ -79,13 +79,13 @@ The launcher will download and install the Story of Alicia game files.
 
 Let it finish before continuing.
 
-## 6. Read and accept the rules
+## 5. Read and accept the rules
 
 Before signing in, read the Story of Alicia rules and confirm that you have reviewed them.
 
 ![Rules](images/07-rules.png)
 
-## 7. Sign in
+## 6. Sign in
 
 The launcher will open the Story of Alicia login page in your browser.
 
@@ -93,7 +93,7 @@ Sign in there, then allow your browser to open the `soa://` link when it asks. T
 
 ![Sign in](images/08-sign-in.png)
 
-## 8. You are ready to play
+## 7. You are ready to play
 
 Once setup is complete, you will reach the main launcher screen.
 
