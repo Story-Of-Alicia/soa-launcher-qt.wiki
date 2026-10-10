@@ -8,7 +8,6 @@ This wiki contains setup instructions, configuration references, troubleshooting
 ## Getting Started
 
 - [[Installing the Launcher]]
-- [[First Launch]]
 - [[Known Issues]]
 
 ## Platform Setup
