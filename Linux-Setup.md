@@ -95,9 +95,7 @@ Sign in there, then allow your browser to open the `soa://` link when it asks. T
 
 ## 7. You are ready to play
 
-Once setup is complete, you will reach the main launcher screen.
-
-Choose the game version you want and press **Enter the playtest**.
+Once setup is complete, you will reach the main launcher screen. Here you just press **Enter the playtest**.
 
 ![Launcher ready](images/09-ready.png)
 
