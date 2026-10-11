@@ -32,8 +32,6 @@ Setup instructions for running Alicia on Linux using Wine or Proton through UMU.
 ### macOS
 
 Setup instructions for running Alicia on macOS on both Intel and Apple Silicon Macs.
-Includes Rosetta 2 requirements for Apple Silicon, launcher configuration, 
-and instructions for using alternative Wine runtimes on both Intel and Apple Silicon.
 
 - [[macOS Setup]]
 - [[macOS Troubleshooting]]
