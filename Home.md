@@ -11,6 +11,7 @@ This wiki provides documentation for running Story of Alicia on Windows, Linux, 
 
 - [[Installing the Launcher]]
 - [[Known Issues]]
+- [[Translating the Launcher]]
 
 ## Platform Setup
 
