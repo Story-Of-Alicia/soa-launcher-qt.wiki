@@ -24,7 +24,7 @@ The launcher checks for installed Wine runtimes and recommends one if available.
 
 Unlike Linux, macOS only has the Wine setup option. There is no Proton or UMU selection.
 
-![Easy Setup](images/02-easy-setup.png)
+![Easy Setup](images/02-easy-setup-macos.png)
 
 ## 3. Set up Wine
 
@@ -54,7 +54,7 @@ If Rosetta is already installed, you can skip this. The launcher itself is unive
 
 If GPTK is detected, select **Use This Setup**. Otherwise, choose **Choose My Own** and select Game Porting Toolkit from the Wine menu.
 
-![Wine setup](images/04-wine-menu.png)
+![Wine setup](images/04-wine-menu-macos.png)
 
 Winetricks is not required for GPTK. If the launcher incorrectly asks for it, see [[Known Issues]].
 
@@ -83,7 +83,7 @@ Intel Macs do not use Rosetta 2 or the Apple Silicon GPTK distribution above.
 3. Return to the launcher and choose **Choose My Own**.
 4. In the Wine menu, select your Wine app, executable, or installation folder.
 
-![Wine setup](images/04-wine-menu.png)
+![Wine setup](images/04-wine-menu-macos.png)
 
 After clicking Continue, move on to choosing where the Wine prefix should be created.
 
@@ -97,7 +97,7 @@ Choose where the launcher should create the Wine prefix used by Alicia.
 
 The default location is recommended. If you choose another folder, make sure your user account can write to it.
 
-![Wine prefix location](images/05-prefix-setup.png)
+![Wine prefix location](images/05-prefix-setup-macos.png)
 
 ## 5. Choose where Alicia should be installed
 
@@ -105,7 +105,7 @@ Choose where you want the game files to be stored.
 
 The default location is fine for most people. If you choose another folder or drive, make sure your user account can write to it.
 
-![Game installation path](images/06-game-install.png)
+![Game installation path](images/06-game-install-macos.png)
 
 The launcher will download and install the Story of Alicia game files.
 
