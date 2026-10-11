@@ -2,8 +2,6 @@ This page walks through setting up the Story of Alicia Launcher on Windows for t
 
 Windows is the simplest setup. You do not need Wine, Proton, or Game Porting Toolkit.
 
-*The images below are temporary previews. They will be replaced with real launcher screenshots.*
-
 > This guide assumes you have already installed the launcher. If not, see [[Installing the Launcher]] first.
 
 ## 1. Read and accept the rules
