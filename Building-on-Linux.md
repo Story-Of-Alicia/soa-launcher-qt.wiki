@@ -66,7 +66,7 @@ SOA_UPDATE_SIGNING_KEY=/path/to/soa-update-key.pem \
   ./packaging/linux/build-release-linux-local.sh
 ```
 
-The release script runs the project tests, performs the Linux portability checks, creates the versioned AppImage, and generates signed update metadata.
+The release script performs the Linux portability checks, creates the versioned AppImage, and generates signed update metadata.
 
 ## Tests
 
