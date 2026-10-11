@@ -4,6 +4,9 @@ Welcome to the documentation for the **Story of Alicia Launcher**.
 
 This wiki provides documentation for running Story of Alicia on Windows, Linux, and macOS. The launchers used on each platform may have different implementations, but this wiki serves as a shared place for setup instructions, troubleshooting, configuration information, and other documentation.
 
+> [!Warning]
+> The wiki is still being updated in real time. Some pages are either missing or being updated.
+
 ## Getting Started
 
 - [[Installing the Launcher]]
