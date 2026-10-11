@@ -26,7 +26,7 @@ Then start it with:
 ./Story_Of_Alicia*.AppImage
 ```
 
-Once the launcher starts, continue to [[Setup on Linux]].
+Once the launcher starts, continue to [[Linux Setup]].
 
 ## macOS
 
@@ -47,4 +47,4 @@ Then open the launcher from /Applications.
 > [!IMPORTANT]
 > macOS support is currently experimental.
 
-Once the launcher starts, continue to [[Setup on macOS]].
+Once the launcher starts, continue to [[macOS Setup]].
