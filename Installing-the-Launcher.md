@@ -17,13 +17,13 @@ Depending on your desktop environment, you may get a prompt asking whether you w
 If you prefer to launch it from a terminal, first give the AppImage permission to run:
 
 ```bash
-chmod +x Story_Of_Alicia*.AppImage
+chmod +x <path to Story_Of_Alicia-<version>-x86_64.appimage>
 ```
 
 Then start it with:
 
 ```bash
-./Story_Of_Alicia*.AppImage
+<path to Story_Of_Alicia-<version>-x86_64.appimage>
 ```
 
 Once the launcher starts, continue to [[Linux Setup]].
