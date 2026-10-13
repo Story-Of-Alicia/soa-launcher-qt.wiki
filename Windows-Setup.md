@@ -54,4 +54,4 @@ If the launcher finds an update, let it finish before launching the game.
 
 ![Ready to play](images/windows/06-ready.png)
 
-If something goes wrong, see [[Windows-Commen-Issues-and-Fixes]].
+If something goes wrong, see [[Windows-Common-Issues-and-Fixes]].
