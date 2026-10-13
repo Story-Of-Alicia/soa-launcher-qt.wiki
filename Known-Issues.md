@@ -2,8 +2,7 @@
 
 ### The game shows up with missing textures and models:
 This primarily happens when the game is running on system wine and is more likely to trigger if you have an NVIDIA GPU as well.
-In the launcher do reset installation and then select either GE or UMU proton runtime.
-**DW-proton is known to currently cause issues with the game, do not try that.**
+In the launcher do **factory reset** and then select to run the game with proton + UMU.
 
 ### Launcher is stuck on waiting for browser auth:
 Currently flatpak browsers cause it to get stuck due to system handler failing to call back. Use a non-flatpak browser from your distro's repository.
