@@ -20,7 +20,7 @@ This wiki provides documentation for running Story of Alicia on Windows, Linux, 
 Setup instructions for installing and running Alicia on Windows using the Windows launcher.
 
 - [[Windows Setup]]
-- [[Windows Commen Issues and Fixes]]
+- [[Windows Common Issues and Fixes]]
 
 ### Linux
 
